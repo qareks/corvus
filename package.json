@@ -1,6 +1,6 @@
 {
   "name": "messenger",
-  "version": "1.2.0",
+  "version": "0.1.0",
   "description": "Just better Messenger app for Windows",
   "main": "main.js",
   "scripts": {
