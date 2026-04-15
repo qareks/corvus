@@ -102,7 +102,9 @@ view.webContents.setWindowOpenHandler(({ url }) => {
       path.startsWith('/login') || 
       path.startsWith('/checkpoint') || 
       path.startsWith('/recover') ||
-      path.startsWith('/security')
+      path.startsWith('/security') ||
+      path.startsWith('/two_step_verification') ||
+      path.startsWith('/two_factor')
     );
 
     if (!(isMessenger || isFbMessages || isAuth)) {
